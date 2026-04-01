@@ -1,0 +1,17 @@
+[project]
+name = "nano-llama"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=4.8.4",
+    "matplotlib>=3.10.8",
+    "tokenizers>=0.22.2",
+    "torch>=2.11.0",
+    "tqdm>=4.67.3",
+]
+
+
+[tool.basedpyright]
+exclude = ["**/__pycache__"]
+typeCheckingMode = "standard"
+reportMissingImports = true

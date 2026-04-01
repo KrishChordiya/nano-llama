@@ -1,0 +1,5 @@
+.venv
+**step_**
+train.bin
+validation.bin
+**__pycache__*
