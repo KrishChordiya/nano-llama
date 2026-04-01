@@ -1,4 +1,4 @@
-# Nano-Llama: 125M Parameter Language Model
+# Nano-Llama: 110M Parameter Language Model
 
 ## 1. Introduction
 Nano-Llama is a custom-built, 125-million parameter language model built entirely from scratch using PyTorch. Designed with modern Llama architecture (Rotary Positional Embeddings, RMSNorm, SwiGLU, and FlashAttention), the model was specifically engineered and optimized to train efficiently on a highly constrained 4GB VRAM consumer GPU. The model was trained on the TinyStories dataset to generate coherent, grammatically correct English narratives.
@@ -29,19 +29,15 @@ Nano-Llama is a custom-built, 125-million parameter language model built entirel
 ## 3. Graphs
 
 *(Below is the loss curve and learning rate schedule over the 15.7k training steps)*
-
+![Graphs](graphs/combined_plots.png)
 
 ## 4. Sample Generation
 
-Here are 5 examples of the model generating text from a given prompt after completing its training.
+Here are 3 examples of the model generating text from a given prompt after completing its training.
 
 **Example 1:**
 * **Input:** "Once upon a time, there was a little dog named"
-* **Output:** "Once upon a time, there was a little dog named Max. Max loved to play in the park with his best friend, a little girl named Lily. One day, Lily and Max went to the park to play. Max saw a big ball and ran to play with it. They played and played until it was time to go home.
-
-Suddenly, Lily heard a loud noise. It was an ambulance with its lights flashing. Max and Lily were scared, but they knew they had to be brave. They watched as the ambulance drove away. Max and Lily held hands and walked home safely.
-
-Max was so happy to have helped his friend. He knew that when he saw something was wrong, he could always ask for help and make friends. From that day on, Max and Lily looked out for each other and remembered that they had a secret to help them. Max knew that even though the ambulance wasight, he had learned an important lesson about helping others."
+* **Output:** "Once upon a time, there was a little dog named Max. Max loved to play in the park with his best friend, a little girl named Lily. One day, Lily and Max went to the park to play. Max saw a big ball and ran to play with it. They played and played until it was time to go home.Suddenly, Lily heard a loud noise. It was an ambulance with its lights flashing. Max and Lily were scared, but they knew they had to be brave. They watched as the ambulance drove away. Max and Lily held hands and walked home safely.Max was so happy to have helped his friend. He knew that when he saw something was wrong, he could always ask for help and make friends. From that day on, Max and Lily looked out for each other and remembered that they had a secret to help them. Max knew that even though the ambulance wasight, he had learned an important lesson about helping others."
 
 **Example 2:**
 * **Input:** "The big red ball rolled down the"
