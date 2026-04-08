@@ -1,7 +1,7 @@
 # Nano-Llama: 110M Parameter Language Model
 
 ## 1. Introduction
-Nano-Llama is a custom-built, 125-million parameter language model built entirely from scratch using PyTorch. Designed with modern Llama architecture (Rotary Positional Embeddings, RMSNorm, SwiGLU, and FlashAttention), the model was specifically engineered and optimized to train efficiently on a highly constrained 4GB VRAM consumer GPU. The model was trained on the TinyStories dataset to generate coherent, grammatically correct English narratives.
+Nano-Llama is a custom-built, 110-million parameter language model built entirely from scratch using PyTorch. Designed with modern Llama architecture (Rotary Positional Embeddings, RMSNorm, SwiGLU, and FlashAttention), the model was specifically engineered and optimized to train efficiently on a highly constrained 4GB VRAM consumer GPU. The model was trained on the TinyStories dataset to generate coherent, grammatically correct English narratives.
 
 ## 2. Project Metrics
 
